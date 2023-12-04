@@ -31,3 +31,5 @@
 ### FAQS
 
 [[Frequently Asked Questions]]
+
+[[Contacts]]
