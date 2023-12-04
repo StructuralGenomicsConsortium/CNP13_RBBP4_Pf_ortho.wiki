@@ -4,7 +4,9 @@
 
 [[Origins of this Project]]
 
-[[The Story so Far]]
+[[The Story so Far: Suitable _Pfal _Orthologue]]
+
+[[The Story so Far: Modelling to rationalise the constructs]]
 
 ### Protein Production
 
