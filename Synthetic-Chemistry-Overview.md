@@ -1,1 +1,1 @@
-The following content is linked to Mohsen's Electronic Lab Note (ELN), and will be shared as soon as possible. I am responsible on recreating some of the OICR compoudns with their intermediate purified.
+The following content is linked to Mohsen's Electronic Lab Note (ELN), and will be shared as soon as possible. I am responsible on recreating some of the OICR compoudns with their intermediate purified for now. 
