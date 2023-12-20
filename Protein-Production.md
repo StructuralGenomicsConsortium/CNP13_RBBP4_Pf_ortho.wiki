@@ -1,6 +1,6 @@
 ### Procedures
 
-The recieved plasmids were turned to bacmids and wee transfected into insect cells (Sf9 cells), as the virus need to be amplfied through P1 and P2 before test expression.
+The recieved plasmids were turned to bacmids and were transfected into insect cells (Sf9 cells), as the virus need to be amplfied through P1 and P2 before test expression.
 
 ### Results
 
